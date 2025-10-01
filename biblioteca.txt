@@ -1,0 +1,40 @@
+Fisico;1984;George Orwell;1949;Disponible
+Fisico;Un mundo feliz;Aldous Huxley;1932;Disponible
+Fisico;Fahrenheit 451;Ray Bradbury;1953;Disponible
+Fisico;La máquina del tiempo;H.G. Wells;1895;Disponible
+Fisico;La guerra de los mundos;H.G. Wells;1898;Disponible
+Fisico;Fundación;Isaac Asimov;1951;Disponible
+Fisico;Yo, robot;Isaac Asimov;1950;Prestado
+Fisico;Viaje al centro de la Tierra;Julio Verne;1864;Disponible
+Fisico;20,000 leguas de viaje submarino;Julio Verne;1870;Disponible
+Fisico;La vuelta al mundo en 80 días;Julio Verne;1872;Prestado
+Fisico;Rebelión en la granja;George Orwell;1945;Disponible
+Fisico;Crónicas marcianas;Ray Bradbury;1950;Disponible
+Fisico;El fin de la eternidad;Isaac Asimov;1955;Disponible
+Fisico;La isla del Dr. Moreau;H.G. Wells;1896;Disponible
+Fisico;De la Tierra a la Luna;Julio Verne;1865;Disponible
+Fisico;Los desposeídos;Ursula K. Le Guin;1974;Disponible
+Fisico;El hombre invisible;H.G. Wells;1897;Disponible
+Fisico;El juego de Ender;Orson Scott Card;1985;Disponible
+Fisico;Dune;Frank Herbert;1965;Disponible
+Fisico;Guía del autoestopista galáctico;Douglas Adams;1979;Disponible
+Digital;Química;Raymond Chang;2021;PDF;Disponible
+Digital;Principios de Bioquímica;David L. Nelson, Michael M. Cox;2021;ePUB;Disponible
+Digital;Clean Code;Robert C. Martin;2008;PDF;Disponible
+Digital;Design Patterns;Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides;1994;ePUB;Disponible
+Digital;Introduction to Algorithms;Thomas H. Cormen;2009;PDF;Disponible
+Digital;Física Universitaria;Sears y Zemansky;2020;PDF;Disponible
+Digital;Python Crash Course;Eric Matthes;2019;ePUB;Disponible
+Digital;Cálculo de una variable;James Stewart;2017;PDF;Disponible
+Digital;Estructuras de datos y algoritmos;Mark Allen Weiss;2017;PDF;Disponible
+Digital;The Pragmatic Programmer;Andrew Hunt, David Thomas;2019;ePUB;Disponible
+Digital;Química Orgánica;John McMurry;2020;PDF;Disponible
+Digital;Física para la Ciencia y la Tecnología;Paul A. Tipler;2013;PDF;Disponible
+Digital;JavaScript: The Good Parts;Douglas Crockford;2008;ePUB;Disponible
+Digital;Biología Molecular de la Célula;Bruce Alberts;2019;PDF;Disponible
+Digital;Clean Architecture;Robert C. Martin;2017;ePUB;Disponible
+Digital;Física Conceptual;Paul G. Hewitt;2015;PDF;Disponible
+Digital;Head First Design Patterns;Eric Freeman, Elisabeth Robson;2020;ePUB;Disponible
+Digital;Biología de Campbell;Lisa A. Urry;2020;PDF;Disponible
+Digital;The Linux Command Line;William Shotts;2019;PDF;Disponible
+Digital;Química Cuántica;Ira N. Levine;2013;PDF;Disponible
