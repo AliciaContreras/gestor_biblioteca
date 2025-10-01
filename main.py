@@ -1,4 +1,3 @@
-# main.py
 import os
 from biblioteca import Biblioteca, Libro, LibroDigital
 

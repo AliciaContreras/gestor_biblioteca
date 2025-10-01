@@ -1,4 +1,3 @@
-# libro_digital.py
 from libro import Libro
 
 class LibroDigital(Libro):

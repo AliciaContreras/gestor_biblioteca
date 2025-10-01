@@ -1,4 +1,3 @@
-# libro.py
 class Libro:
     def __init__(self, titulo, autor, año, estado="Disponible"):
         if not isinstance(titulo, str) or not titulo.strip():

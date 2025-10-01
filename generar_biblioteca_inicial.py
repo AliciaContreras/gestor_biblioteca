@@ -1,10 +1,5 @@
-# generar_biblioteca_inicial.py
-
 def crear_archivo_biblioteca():
-    """
-    Genera un archivo 'biblioteca.txt' con datos de ejemplo completos,
-    listo para ser cargado por la aplicación principal.
-    """
+
     
     libros_fisicos = [
         {"titulo": "1984", "autor": "George Orwell", "año": 1949, "estado": "Disponible"},
